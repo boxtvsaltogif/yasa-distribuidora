@@ -13,6 +13,11 @@ type Product = {
 };
 
 const whatsapp = "5511974177163";
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+function assetPath(path: string) {
+  return `${basePath}${path}`;
+}
 
 const products: Product[] = [
   {
@@ -191,7 +196,7 @@ export default function SiteClient() {
     <main>
       <header className="site-header">
         <a className="brand" href="#home" aria-label="YASA Distribuidora - início">
-          <img src="/media/logo-yasa-oficial.jpg" alt="YASA Representação e Distribuição no Varejo" width="685" height="251" decoding="async" />
+          <img src={assetPath("/media/logo-yasa-oficial.jpg")} alt="YASA Representação e Distribuição no Varejo" width="685" height="251" decoding="async" />
         </a>
         <button
           className="menu-button"
@@ -213,7 +218,7 @@ export default function SiteClient() {
       </header>
 
       <section className="hero" id="home">
-        <img src="/media/banner-yasa.webp" alt="YASA Distribuidora - Perfumaria e Produtos Premium" width="2048" height="877" fetchPriority="high" />
+        <img src={assetPath("/media/banner-yasa.webp")} alt="YASA Distribuidora - Perfumaria e Produtos Premium" width="2048" height="877" fetchPriority="high" />
       </section>
 
       <section className="hero-intro" aria-label="Apresentação da YASA Distribuidora">
@@ -268,7 +273,7 @@ export default function SiteClient() {
             <article className="product-card reveal" key={product.title}>
               <div className="product-media">
                 {product.badge && <span className="badge">{product.badge}</span>}
-                <img src={product.image} alt={product.title} loading="lazy" decoding="async" />
+                <img src={assetPath(product.image)} alt={product.title} loading="lazy" decoding="async" />
               </div>
               <div className="product-content">
                 <span className="product-category">{product.category}</span>
@@ -292,7 +297,7 @@ export default function SiteClient() {
       <section className="section lines-section" id="linhas">
         <div className="video-panel reveal">
           <video controls playsInline preload="metadata" aria-label="Produtos YASA em ação">
-            <source src="/media/video-offco.mp4" type="video/mp4" />
+            <source src={assetPath("/media/video-offco.mp4")} type="video/mp4" />
             Seu navegador não suporta vídeo HTML5.
           </video>
           <div>
@@ -338,7 +343,7 @@ export default function SiteClient() {
       </section>
 
       <footer>
-        <a className="brand footer-brand" href="#home" aria-label="YASA Distribuidora - início"><img src="/media/logo-yasa-oficial.jpg" alt="YASA Representação e Distribuição no Varejo" width="685" height="251" loading="lazy" decoding="async" /></a>
+        <a className="brand footer-brand" href="#home" aria-label="YASA Distribuidora - início"><img src={assetPath("/media/logo-yasa-oficial.jpg")} alt="YASA Representação e Distribuição no Varejo" width="685" height="251" loading="lazy" decoding="async" /></a>
         <p>© 2026 YASA Distribuidora. Todos os direitos reservados.</p>
         <a href="#home" aria-label="Voltar ao topo">Voltar ao topo ↑</a>
       </footer>

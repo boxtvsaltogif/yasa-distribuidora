@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://boxtvsaltogif.github.io/yasa-distribuidora/sitemap.xml
