@@ -215,7 +215,10 @@ export default function SiteClient() {
 
       <section className="hero" id="home">
         <img src="/media/banner-yasa.webp" alt="YASA Distribuidora - Perfumaria e Produtos Premium" />
-        <div className="hero-copy reveal">
+      </section>
+
+      <section className="hero-intro" aria-label="Apresentação da YASA Distribuidora">
+        <div className="hero-copy">
           <p className="eyebrow">Representação e distribuição para o varejo</p>
           <h1>Produtos selecionados. Parcerias que geram resultados.</h1>
           <p>Atendimento direto para Salto, Itu, Indaiatuba e cidades vizinhas.</p>
