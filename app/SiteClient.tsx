@@ -191,7 +191,7 @@ export default function SiteClient() {
     <main>
       <header className="site-header">
         <a className="brand" href="#home" aria-label="YASA Distribuidora - início">
-          <img src="/media/logo-yasa-oficial.jpg" alt="YASA Representação e Distribuição no Varejo" />
+          <img src="/media/logo-yasa-oficial.jpg" alt="YASA Representação e Distribuição no Varejo" width="685" height="251" decoding="async" />
         </a>
         <button
           className="menu-button"
@@ -213,7 +213,7 @@ export default function SiteClient() {
       </header>
 
       <section className="hero" id="home">
-        <img src="/media/banner-yasa.webp" alt="YASA Distribuidora - Perfumaria e Produtos Premium" />
+        <img src="/media/banner-yasa.webp" alt="YASA Distribuidora - Perfumaria e Produtos Premium" width="2048" height="877" fetchPriority="high" />
       </section>
 
       <section className="hero-intro" aria-label="Apresentação da YASA Distribuidora">
@@ -268,7 +268,7 @@ export default function SiteClient() {
             <article className="product-card reveal" key={product.title}>
               <div className="product-media">
                 {product.badge && <span className="badge">{product.badge}</span>}
-                <img src={product.image} alt={product.title} loading="lazy" />
+                <img src={product.image} alt={product.title} loading="lazy" decoding="async" />
               </div>
               <div className="product-content">
                 <span className="product-category">{product.category}</span>
@@ -338,7 +338,7 @@ export default function SiteClient() {
       </section>
 
       <footer>
-        <a className="brand footer-brand" href="#home" aria-label="YASA Distribuidora - início"><img src="/media/logo-yasa-oficial.jpg" alt="YASA Representação e Distribuição no Varejo" /></a>
+        <a className="brand footer-brand" href="#home" aria-label="YASA Distribuidora - início"><img src="/media/logo-yasa-oficial.jpg" alt="YASA Representação e Distribuição no Varejo" width="685" height="251" loading="lazy" decoding="async" /></a>
         <p>© 2026 YASA Distribuidora. Todos os direitos reservados.</p>
         <a href="#home" aria-label="Voltar ao topo">Voltar ao topo ↑</a>
       </footer>
