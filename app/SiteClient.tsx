@@ -26,7 +26,7 @@ const products: Product[] = [
     title: "Mini Body Spray TRIBAL",
     image: "/media/mini-body-spray.jpg",
     category: "TRIBAL",
-    description: "Kit com 3 fragrâncias em tamanho mini.",
+    description: "Kit com três fragrâncias em tamanho compacto.",
     badge: "Novidade",
   },
   {
@@ -58,13 +58,13 @@ const products: Product[] = [
     title: "Kit Whisky",
     image: "/media/kit-whisky.jpg",
     category: "TRIBAL",
-    description: "Shampoo 3x1 e modelador capilar em um kit masculino completo.",
+    description: "Shampoo 3 em 1 e modelador capilar em um kit masculino completo.",
   },
   {
     title: "Gel Fixador e Modelador",
     image: "/media/catalogo-gel-cola.jpg",
     category: "TRIBAL",
-    description: "Modeladores de alta performance, longa duração e sem álcool.",
+    description: "Modeladores de alto desempenho, longa duração e sem álcool.",
   },
   {
     title: "Body Splash Bélit",
@@ -132,7 +132,7 @@ const products: Product[] = [
     title: "OffCô Ikebana",
     image: "/media/offco-publicitario.jpg",
     category: "OffCô",
-    description: "Deixe em Off o mau cheiro do nº2. Bloqueador de odores eficaz.",
+    description: "Deixe em Off o mau cheiro do nº 2. Bloqueador de odores eficaz.",
   },
   {
     title: "OffCô Capim Limão",
@@ -229,17 +229,17 @@ export default function SiteClient() {
       <section className="trust-strip" aria-label="Diferenciais da YASA">
         <div><strong>29+ anos</strong><span>de experiência comercial</span></div>
         <div><strong>Atendimento regional</strong><span>ágil, direto e próximo</span></div>
-        <div><strong>Portfólio selecionado</strong><span>para giro e satisfação</span></div>
+        <div><strong>Portfólio selecionado</strong><span>para aumentar o giro e a satisfação dos clientes</span></div>
       </section>
 
       <section className="section about reveal">
         <div className="section-heading compact">
           <p className="eyebrow">Sobre a YASA</p>
-          <h2>Qualidade e Assertividade Comercial no Varejo</h2>
+          <h2>Qualidade e assertividade comercial no varejo</h2>
         </div>
         <div className="about-copy">
           <p>A <strong>YASA Distribuidora</strong> atua com foco na representação e distribuição ágil para o varejo de Salto, Itu, Indaiatuba e cidades vizinhas. Nosso compromisso é entregar Perfumaria e Produtos Premium com total responsabilidade e parceria.</p>
-          <p>Sob a liderança do Diretor Comercial Ricardo de Amorim, com <strong>mais de 29 anos de experiência</strong> no mercado corporativo e passagens por gigantes multinacionais como Nestlé, Pepsico e Catupiry, oferecemos ao seu varejo um atendimento estratégico, direto e focado em resultados reais.</p>
+          <p>Sob a liderança do diretor comercial Ricardo de Amorim, que possui <strong>mais de 29 anos de experiência</strong> no mercado corporativo e passagens por empresas de destaque, como Nestlé, PepsiCo e Catupiry, oferecemos ao varejo um atendimento estratégico, direto e focado em resultados reais.</p>
         </div>
       </section>
 
@@ -297,7 +297,7 @@ export default function SiteClient() {
           </video>
           <div>
             <p className="eyebrow">Veja em ação</p>
-            <h2>Conheça Nossos Produtos em Ação</h2>
+            <h2>Conheça nossos produtos em ação</h2>
             <p>Uma apresentação rápida para conhecer aplicações, embalagens e oportunidades para o seu ponto de venda.</p>
             <a className="text-link" href={`https://wa.me/${whatsapp}`} target="_blank" rel="noreferrer">Quero receber o catálogo completo ↗</a>
           </div>
@@ -306,7 +306,7 @@ export default function SiteClient() {
         <div className="line-grid">
           <article className="line-card reveal">
             <span>01</span><h3>TRIBAL & For Men</h3>
-            <ul><li>Body Sprays (Fragrâncias Premium Lendário e Whisky)</li><li>Modeladores Capilares (Gel Cola, Cera, Carbon Cola)</li><li>Shampoo 3x1 e Leave-in</li><li>Cuidado para Barba e Tattoo (Balm, Óleo Ozonizado)</li></ul>
+            <ul><li>Body Sprays (Fragrâncias Premium Lendário e Whisky)</li><li>Modeladores Capilares (Gel Cola, Cera, Carbon Cola)</li><li>Shampoo 3 em 1 e Leave-in</li><li>Cuidado para Barba e Tattoo (Balm, Óleo Ozonizado)</li></ul>
           </article>
           <article className="line-card reveal">
             <span>02</span><h3>Bélit Premium</h3>
@@ -318,7 +318,7 @@ export default function SiteClient() {
           </article>
           <article className="line-card reveal">
             <span>04</span><h3>Linha OffCô</h3>
-            <ul><li>Bloqueadores de Odores Sanitários</li><li>Opções em fragrâncias Capim Limão e Floral</li><li>Embalagens práticas em display para exposição no caixa</li></ul>
+            <ul><li>Bloqueadores de Odores Sanitários</li><li>Opções nas fragrâncias capim-limão e floral</li><li>Embalagens práticas em display para exposição no caixa</li></ul>
           </article>
         </div>
       </section>
@@ -326,13 +326,13 @@ export default function SiteClient() {
       <section className="contact-section" id="contatos">
         <div className="contact-copy reveal">
           <p className="eyebrow">Atendimento comercial</p>
-          <h2>Fale Conosco</h2>
+          <h2>Fale conosco</h2>
           <p>Estamos prontos para atender o seu negócio com agilidade e construir uma grande parceria.</p>
         </div>
         <div className="contact-actions reveal">
-          <a className="button primary" href="https://yasadistrib-zsnoedcu.manus.space/catalogo-lupell.pdf" target="_blank" rel="noreferrer">Solicitar Catálogo ↗</a>
+          <a className="button primary" href="https://yasadistrib-zsnoedcu.manus.space/catalogo-lupell.pdf" target="_blank" rel="noreferrer">Solicitar catálogo ↗</a>
           <a className="button whatsapp" href={`https://wa.me/${whatsapp}`} target="_blank" rel="noreferrer">Chamar no WhatsApp ↗</a>
-          <a className="button ghost" href="mailto:contato@yasadistribuidora.com.br">Enviar E-mail</a>
+          <a className="button ghost" href="mailto:contato@yasadistribuidora.com.br">Enviar e-mail</a>
           <a className="button ghost" href="https://www.instagram.com/distribuidora_yasa/" target="_blank" rel="noreferrer">Instagram ↗</a>
         </div>
       </section>
