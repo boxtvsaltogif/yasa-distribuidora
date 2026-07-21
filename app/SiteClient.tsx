@@ -20,14 +20,14 @@ const products: Product[] = [
     image: "/media/catalogo-body-sprays.jpg",
     category: "TRIBAL",
     description: "Fragrâncias lendárias: Invictus, 212 VIP, Whisky e Gold.",
-    badge: "Pré-venda",
+    badge: "Novidade",
   },
   {
     title: "Mini Body Spray TRIBAL",
     image: "/media/mini-body-spray.jpg",
     category: "TRIBAL",
     description: "Kit com 3 fragrâncias em tamanho mini.",
-    badge: "Pré-venda",
+    badge: "Novidade",
   },
   {
     title: "TRIBAL & For Men",
@@ -71,7 +71,7 @@ const products: Product[] = [
     image: "/media/catalogo-body-splash.jpg",
     category: "Bélit",
     description: "Allaya, Royal, Kiss Vanilla e Rose Girl com fragrâncias premium.",
-    badge: "Pré-venda",
+    badge: "Promoção",
   },
   {
     title: "Sabonete Feminino",
@@ -120,7 +120,7 @@ const products: Product[] = [
     image: "/media/catalogo-aromatizadores.jpg",
     category: "Ikebana",
     description: "Opções práticas para perfumar ambientes com fragrâncias marcantes.",
-    badge: "Pré-venda",
+    badge: "Novidade",
   },
   {
     title: "Refis de Sabonete Líquido",
@@ -191,8 +191,7 @@ export default function SiteClient() {
     <main>
       <header className="site-header">
         <a className="brand" href="#home" aria-label="YASA Distribuidora - início">
-          <span className="brand-mark">Y</span>
-          <span>YASA <small>DISTRIBUIDORA</small></span>
+          <img src="/media/logo-yasa-oficial.jpg" alt="YASA Representação e Distribuição no Varejo" />
         </a>
         <button
           className="menu-button"
@@ -218,10 +217,8 @@ export default function SiteClient() {
       </section>
 
       <section className="hero-intro" aria-label="Apresentação da YASA Distribuidora">
-        <div className="hero-copy">
-          <p className="eyebrow">Representação e distribuição para o varejo</p>
-          <h1>Produtos selecionados. Parcerias que geram resultados.</h1>
-          <p>Atendimento direto para Salto, Itu, Indaiatuba e cidades vizinhas.</p>
+        <div className="hero-intro-content">
+          <p><strong>Atendimento comercial direto</strong> para Salto, Itu, Indaiatuba e cidades vizinhas.</p>
           <div className="hero-actions">
             <a className="button primary" href="#produtos">Ver produtos</a>
             <a className="button secondary" href={`https://wa.me/${whatsapp}`} target="_blank" rel="noreferrer">Falar com a YASA <span>↗</span></a>
@@ -341,7 +338,7 @@ export default function SiteClient() {
       </section>
 
       <footer>
-        <a className="brand footer-brand" href="#home"><span className="brand-mark">Y</span><span>YASA <small>DISTRIBUIDORA</small></span></a>
+        <a className="brand footer-brand" href="#home" aria-label="YASA Distribuidora - início"><img src="/media/logo-yasa-oficial.jpg" alt="YASA Representação e Distribuição no Varejo" /></a>
         <p>© 2026 YASA Distribuidora. Todos os direitos reservados.</p>
         <a href="#home" aria-label="Voltar ao topo">Voltar ao topo ↑</a>
       </footer>
