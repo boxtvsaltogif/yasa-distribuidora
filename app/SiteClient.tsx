@@ -343,9 +343,6 @@ export default function SiteClient() {
         <a href="#home" aria-label="Voltar ao topo">Voltar ao topo ↑</a>
       </footer>
 
-      <a className="floating-whatsapp" href={`https://wa.me/${whatsapp}`} target="_blank" rel="noreferrer" aria-label="Falar com a YASA pelo WhatsApp">
-        <span>WhatsApp</span> ↗
-      </a>
     </main>
   );
 }
