@@ -18,6 +18,7 @@ export const metadata: Metadata = {
     alternates: { canonical: publicUrl },
     icons: { icon: `${publicPath}/favicon.svg` },
     robots: { index: true, follow: true },
+    verification: { google: "0hj4a-aFu24exsOEN3pd9WWPPVUvsyD8Kf1Jyt7WvlQ" },
     openGraph: {
       title: "YASA Distribuidora",
       description: "Produtos selecionados. Parcerias que geram resultados.",
@@ -38,7 +39,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="pt-BR">
-      <body>{children}</body>
+      <body>{children}<script async src="https://www.googletagmanager.com/gtag/js?id=G-1VMDRLMP8N" /><script dangerouslySetInnerHTML={{ __html: "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1VMDRLMP8N');" }} /></body>
     </html>
   );
 }
